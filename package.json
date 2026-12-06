@@ -31,7 +31,7 @@
     "@nestjs/swagger": "^7.0.0",
     "@nestjs/throttler": "^5.0.0",
     "axios": "^1.12.2",
-    "cache-manager": "^4.1.0",
+    "cache-manager": "^7.2.9",
     "cache-manager-memory-store": "^1.1.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.0",
